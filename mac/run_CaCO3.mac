@@ -1,0 +1,157 @@
+/vis/disable
+/shield/thickness 2 cm
+/shield/filler 0
+
+/gps/energy 0.1 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.3 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.662 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.8 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.0 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.173 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.332 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.50 MeV
+/run/beamOn 1000000
+
+/shield/filler 0.1 
+
+/gps/energy 0.1 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.3 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.662 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.8 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.0 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.173 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.332 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.50 MeV
+/run/beamOn 1000000
+
+/shield/filler 0.2
+
+/gps/energy 0.1 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.3 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.662 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.8 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.0 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.173 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.332 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.50 MeV
+/run/beamOn 1000000
+
+/shield/filler 0.30
+
+/gps/energy 0.1 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.3 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.662 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.8 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.0 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.173 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.332 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.50 MeV
+/run/beamOn 1000000
+
+/shield/filler 0.40
+
+/gps/energy 0.1 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.3 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.662 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.8 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.0 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.173 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.332 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.50 MeV
+/run/beamOn 1000000
+
+/shield/filler 0.5 
+
+/gps/energy 0.1 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.3 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.662 MeV
+/run/beamOn 1000000
+#
+/gps/energy 0.8 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.0 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.173 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.332 MeV
+/run/beamOn 1000000
+#
+/gps/energy 1.50 MeV
+/run/beamOn 1000000

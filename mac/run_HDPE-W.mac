@@ -1,0 +1,25 @@
+/shield/filler 0.15
+
+/gps/energy 0.0479 MeV
+/run/beamOn 1000000
+
+/gps/energy 0.0652 MeV
+/run/beamOn 1000000
+
+/gps/energy 0.0833 MeV
+/run/beamOn 1000000
+
+/gps/energy 0.1 MeV
+/run/beamOn 1000000
+
+/gps/energy 0.118 MeV
+/run/beamOn 1000000
+
+/gps/energy 0.165 MeV
+/run/beamOn 1000000
+
+/gps/energy 0.207 MeV
+/run/beamOn 1000000
+
+/gps/energy 0.248 MeV
+/run/beamOn 1000000
